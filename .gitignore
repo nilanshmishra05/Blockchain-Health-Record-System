@@ -1,0 +1,27 @@
+# Dependency directories
+node_modules/
+**/node_modules/
+
+# Environment variables
+.env
+**/.env
+
+# Hardhat/Build artifacts
+artifacts/
+cache/
+typechain/
+typechain-types/
+
+# Production/Distribution builds
+dist/
+build/
+
+# IDE files
+.vscode/
+.idea/
+.antigravity-ide/
+.gemini/
+
+# OS files
+.DS_Store
+Thumbs.db

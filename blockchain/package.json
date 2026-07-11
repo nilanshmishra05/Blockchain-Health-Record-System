@@ -1,0 +1,17 @@
+{
+  "name": "blockchain-health-record-system-blockchain",
+  "version": "1.0.0",
+  "description": "Smart contracts for Blockchain Health Record System",
+  "main": "index.js",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "node": "hardhat node"
+  },
+  "dependencies": {
+    "hardhat": "^2.19.1"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0"
+  }
+}
